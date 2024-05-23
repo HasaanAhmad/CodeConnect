@@ -17,6 +17,7 @@ node_modules/
 
 # Ignore node modules inside any directory
 **/node_modules/
+config.bat
 
 # Security: block secrets and PolinRider droppers
 .env
